@@ -1,6 +1,6 @@
 # Judul Project
 
-Global Video Game Sales Data Analysis
+Video Game Sales Data Analysis
 
 ## Repository Outline
 
@@ -33,3 +33,4 @@ dengan library pandas, matplotlib, seaborn, dan scipy
 ## Reference
 
 Dashboard URL: https://public.tableau.com/views/VideoGameSalesDashboard_17623604604390/VideoGameSalesDashboard?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+
